@@ -1,0 +1,8 @@
+Metric,YOLO11m
+Total samples,1500.0
+Average ground-truth defects / image,6.68
+Average predicted regions / image,7.14
+Difference from ground truth,0.46
+Median ground-truth defects / image,7.0
+Median predicted regions / image,7.0
+Maximum predicted regions,17.0
