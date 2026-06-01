@@ -1,2 +1,8 @@
-yolo_data/ 
-data/ 
+*.jpg 
+*.jpeg 
+*.png 
+*.bmp 
+*.tiff 
+*.tif 
+*.gif 
+*.webp 
